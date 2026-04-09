@@ -87,7 +87,7 @@ enron-friend-recommendation/
 ## 🚀 Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/enron-friend-recommendation.git
+git clone https://github.com/SHARMI-P/enron-friend-recommendation.git
 cd enron-friend-recommendation
 
 python -m venv venv
